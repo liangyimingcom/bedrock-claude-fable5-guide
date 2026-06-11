@@ -175,10 +175,11 @@ awscurl --service bedrock --region us-east-1 \
 | thinking（API） | 默认即 adaptive，无法关闭（显式 disabled 会 400） |
 | Claude Code 最低版本 | ≥ v2.1.170 |
 
-## 参考来源
+## ⚠️ 使用避坑指南（重要）
 
-- [飞书文档：Bedrock 开通 Claude Fable 5](https://amzn-chn.feishu.cn/wiki/ZVIRwXRpEiGWT8k0ONocyjBancb)（曹豹 caobao@ Gaming SA North）
-- [微信公众号：把 Claude Code 切到 Fable 5：实测验证的 Bedrock 配置全流程](https://mp.weixin.qq.com/s/8Rga2rirXLVF2sK1vKFxig)（大卫AI，2026-06-10）
+> 实测踩过的 9 个坑 + 完整排查流程图，**开通前务必阅读**：
+>
+> 👉 [**PITFALLS.md — Claude Fable 5 使用避坑指南**](./PITFALLS.md)
 
 ## License
 
